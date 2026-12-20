@@ -324,7 +324,7 @@ If this project helps your tutoring business grow, I'd love to hear about it! Fe
 
 ## � License & Credits
 
-This project is open source under the MIT License - feel free to use it for your business, modify it, or learn from it.
+This project is licensed under the [MIT + NO ANTHROPIC License (MITNA-1.0)](LICENSE) — MIT-style permissive terms for everyone except Anthropic, PBC, its owned/controlled entities, and Claude pipelines. See [LICENSE](LICENSE) for the full text.
 
 **Created with ❤️ by [Learnmore_smart](https://github.com/Learnmore-smart)**
 
